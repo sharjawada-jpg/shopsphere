@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./images/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#14213d" />
+    <meta name="description" content="Discover quality products, trusted sellers and a smarter way to shop with ShopSphere." />
+    <title>ShopSphere</title>
+    <meta name="claude:search" content="A clickable preview of the ShopSphere online marketplace storefront: home page, product catalog with search, categories and sorting, wishlist, editable cart and checkout summary. It looks like a modern e-commerce shop with a navy and blue palette and illustrated product images. Also called an online store, shop demo or e-commerce website." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?
+family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <script>
+      try {
+        var choice = localStorage.getItem("shopsphere-theme");
+        var dark = choice === "dark" || (choice !== "light" && window.matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      } catch (error) {}
+    </script>
+    <script type="module" crossorigin src="./script.js"></script>
+    <link rel="stylesheet" crossorigin href="./style.css">
+  </head>
+  <body>
+    <div style="background:#fff7e0;color:#5c4400;font:13px/1.4 'DM Sans',sans-serif;text-align:center;padding:7px 12px;border-bottom:1px solid #f0dfa8">Demo store: orders, sign-in and reviews are saved in this browser only.</div>
+    <div id="root"></div>
+  </body>
+</html>
